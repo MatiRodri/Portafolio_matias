@@ -1,0 +1,299 @@
+<div class="min-h-screen overflow-x-hidden bg-gray-50 dark:bg-gray-900 font-sans text-gray-800 dark:text-gray-100 transition-colors duration-300">
+  
+  <nav class="bg-white dark:bg-gray-800 shadow-sm py-4 px-6 md:px-12 flex justify-between items-center sticky top-0 z-10 transition-colors duration-300">
+    <h1 class="text-xl font-black text-blue-700 dark:text-blue-400 tracking-tight">Matías Rodríguez</h1>
+    
+    <div class="flex items-center space-x-6">
+      <ul class="hidden md:flex space-x-6 text-sm font-semibold text-gray-600 dark:text-gray-300">
+        <li><a href="#sobre-mi" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Sobre Mí</a></li>
+        <li><a href="#habilidades" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Habilidades</a></li>
+        <li><a href="#proyectos" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Proyectos</a></li>
+      </ul>
+
+      <button (click)="toggleTheme()" class="p-2 rounded-lg bg-gray-100 dark:bg-gray-700 text-gray-600 dark:text-gray-300 hover:bg-gray-200 dark:hover:bg-gray-600 transition-colors focus:outline-none">
+        
+        <svg [class.hidden]="!isDarkMode" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"></path></svg>
+        
+        <svg [class.hidden]="isDarkMode" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"></path></svg>
+      </button>
+    </div>
+  </nav>
+
+  <main class="max-w-5xl mx-auto py-12 px-6">
+     
+     <section id="sobre-mi" class="flex flex-col items-center text-center py-20 md:py-32">
+        <span class="text-blue-600 dark:text-blue-400 font-bold tracking-wider uppercase text-sm mb-4">Portafolio Profesional</span>
+        
+        <img 
+          src="perfil.jpg" 
+          alt="Foto de Matías Rodríguez" 
+          class="w-40 h-40 object-cover rounded-full border-4 border-white dark:border-gray-700 shadow-lg mb-6 transition-colors duration-300"
+        >
+        <h2 class="text-4xl md:text-6xl font-extrabold text-gray-900 dark:text-white mb-6 leading-tight transition-colors duration-300">
+          ¡Hola! Soy <span class="bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 text-transparent bg-clip-text">Matías Rodríguez</span>
+        </h2>
+        
+        <p class="text-lg md:text-xl text-gray-600 dark:text-gray-300 mb-10 max-w-2xl leading-relaxed transition-colors duration-300">
+          Estudiante de Ingeniería en Informática especializado en <strong class="bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 text-transparent bg-clip-text font-extrabold">Ciencia de Datos</strong>. 
+          Me interesa el Análisis de Datos y la exploración de algoritmos de Machine Learning. Me entusiasma la idea de extraer valor de los datos para la toma de decisiones.
+        <div class="flex flex-col sm:flex-row gap-4">
+          <a href="#proyectos" class="bg-blue-700 hover:bg-blue-800 dark:bg-blue-600 dark:hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-bold shadow-md hover:-translate-y-1 transition-all text-center">
+            Ver mis Proyectos
+          </a>
+          
+          <a href="CV_Matias_Rodriguez.pdf" download="CV_Matias_Rodriguez.pdf" target="_blank" class="bg-white dark:bg-gray-800 border-2 border-blue-700 dark:border-blue-400 text-blue-700 dark:text-blue-400 px-8 py-3 rounded-lg font-bold shadow-sm hover:bg-blue-50 dark:hover:bg-gray-700 transition-all text-center cursor-pointer">
+            Descargar CV
+          </a>
+        </div>
+     </section>
+     <section id="habilidades" class="py-20 border-t border-gray-200 mt-10">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white mb-4 transition-colors">Habilidades Técnicas</h2>
+          <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto transition-colors">
+            Competencias desarrolladas a través de mi formación en Ingeniería en Informática y proyectos personales, respaldadas por certificaciones académicas.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16">
+          
+          <div>
+            <h3 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-6 flex items-center transition-colors">
+              <svg class="w-6 h-6 mr-2 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+              Tecnologías y Lenguajes
+            </h3>
+            
+            <div class="space-y-5">
+              <div>
+                <div class="flex justify-between mb-1">
+                  <span class="font-semibold text-gray-700 dark:text-gray-300">Bases de Datos (SQL / Modelado)</span>
+                  <span class="text-sm text-gray-500 dark:text-gray-400">Intermedio</span>
+                </div>
+                <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5 transition-colors">
+                  <div class="bg-blue-600 dark:bg-blue-500 h-2.5 rounded-full" style="width: 50%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between mb-1">
+                  <span class="font-semibold text-gray-700 dark:text-gray-300">Ciencia de Datos (Python / BI)</span>
+                  <span class="text-sm text-gray-500 dark:text-gray-400">Intermedio-Alto</span>
+                </div>
+                <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5 transition-colors">
+                  <div class="bg-emerald-500 dark:bg-emerald-400 h-2.5 rounded-full" style="width: 60%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between mb-1">
+                  <span class="font-semibold text-gray-700 dark:text-gray-300">Desarrollo Web (HTML, CSS, Angular)</span>
+                  <span class="text-sm text-gray-500 dark:text-gray-400">Intermedio</span>
+                </div>
+                <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5 transition-colors">
+                  <div class="bg-purple-500 dark:bg-purple-400 h-2.5 rounded-full" style="width: 50%"></div>
+                </div>
+              </div>
+
+              <div>
+                <div class="flex justify-between mb-1">
+                  <span class="font-semibold text-gray-700 dark:text-gray-300">Inglés (Certificación Internacional B2)</span>
+                  <span class="text-sm text-gray-500 dark:text-gray-400">Intermedio-Alto</span>
+                </div>
+                <div class="w-full bg-gray-200 dark:bg-gray-700 rounded-full h-2.5 transition-colors">
+                  <div class="bg-indigo-500 dark:bg-indigo-400 h-2.5 rounded-full" style="width: 80%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="text-2xl font-bold text-gray-800 dark:text-gray-100 mb-6 flex items-center transition-colors">
+              <svg class="w-6 h-6 mr-2 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              Certificaciones Académicas
+            </h3>
+            
+            <p class="text-sm text-gray-500 dark:text-gray-400 mb-4 transition-colors">Módulos aprobados en el Instituto Profesional Duoc UC:</p>
+            
+            <div class="flex flex-wrap gap-3">
+              <span class="bg-emerald-50 dark:bg-emerald-900/30 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 px-4 py-2 rounded-lg text-sm font-semibold shadow-sm transition-colors">Especialización en Ciencia de Datos</span>
+              <span class="bg-emerald-50 dark:bg-emerald-900/30 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 px-4 py-2 rounded-lg text-sm font-semibold shadow-sm transition-colors">Desarrollo de Modelos de Datos</span>
+              <span class="bg-emerald-50 dark:bg-emerald-900/30 border border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-300 px-4 py-2 rounded-lg text-sm font-semibold shadow-sm transition-colors">Inteligencia de Negocios</span>
+              
+              <span class="bg-blue-50 dark:bg-blue-900/30 border border-blue-200 dark:border-blue-800 text-blue-800 dark:text-blue-300 px-4 py-2 rounded-lg text-sm font-semibold shadow-sm transition-colors">Programación de Software</span>
+              <span class="bg-blue-50 dark:bg-blue-900/30 border border-blue-200 dark:border-blue-800 text-blue-800 dark:text-blue-300 px-4 py-2 rounded-lg text-sm font-semibold shadow-sm transition-colors">Arquitectura de Software</span>
+              <span class="bg-blue-50 dark:bg-blue-900/30 border border-blue-200 dark:border-blue-800 text-blue-800 dark:text-blue-300 px-4 py-2 rounded-lg text-sm font-semibold shadow-sm transition-colors">Calidad de Software</span>
+              
+              <span class="bg-purple-50 dark:bg-purple-900/30 border border-purple-200 dark:border-purple-800 text-purple-800 dark:text-purple-300 px-4 py-2 rounded-lg text-sm font-semibold shadow-sm transition-colors">Gestión de Proyectos Informáticos</span>
+              <span class="bg-purple-50 dark:bg-purple-900/30 border border-purple-200 dark:border-purple-800 text-purple-800 dark:text-purple-300 px-4 py-2 rounded-lg text-sm font-semibold shadow-sm transition-colors">Análisis y Planificación de Requerimientos</span>
+            </div>
+          </div>
+
+        </div>
+     </section>
+
+     <section id="proyectos" class="py-20 border-t border-gray-200 dark:border-gray-700 mt-10 transition-colors">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white mb-4 transition-colors">Proyectos Destacados</h2>
+          <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto transition-colors">
+            Una selección de mis desarrollos académicos y trabajos independientes que demuestran mis habilidades técnicas, analíticas y dominio del inglés.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <div class="bg-white dark:bg-gray-800 rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 dark:border-gray-700 overflow-hidden flex flex-col group">
+            <div class="h-48 w-full overflow-hidden bg-gray-100 dark:bg-gray-900">
+              <img 
+                src="proyecto-imbitis.jpg" 
+                alt="Captura del videojuego traducido en RPG Maker" 
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              >
+            </div>
+            <div class="p-6 flex-grow flex flex-col">
+              <div class="flex flex-wrap gap-2 mb-3">
+                <span class="bg-blue-100 dark:bg-blue-900/50 text-blue-800 dark:text-blue-300 text-xs font-bold px-2.5 py-1 rounded">Localización</span>
+                <span class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-300 text-xs font-bold px-2.5 py-1 rounded">JSON / Scripts</span>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3 transition-colors">Traducción de Videojuego (RPG Maker MV/MZ)</h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 flex-grow transition-colors">
+                Adaptación cultural y traducción completa de un título independiente. Modificación de archivos del sistema y control de calidad en interfaces.
+              </p>
+              <a href="https://github.com/MatiRodri/Imbitis" target="_blank" rel="noopener noreferrer" class="text-blue-700 dark:text-blue-400 font-bold hover:text-blue-800 dark:hover:text-blue-300 transition-colors inline-flex items-center">
+                Ver detalles &rarr;
+              </a>
+            </div>
+          </div>
+
+          <div class="bg-white dark:bg-gray-800 rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 dark:border-gray-700 overflow-hidden flex flex-col group">
+            <div class="h-48 w-full overflow-hidden bg-gray-100 dark:bg-gray-900">
+              <img 
+                src="proyecto-datos.jpg" 
+                alt="Dashboard de análisis de datos y Machine Learning" 
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              >
+            </div>
+            <div class="p-6 flex-grow flex flex-col">
+              <div class="flex flex-wrap gap-2 mb-3">
+                <span class="bg-emerald-100 dark:bg-emerald-900/50 text-emerald-800 dark:text-emerald-300 text-xs font-bold px-2.5 py-1 rounded">Ciencia de Datos</span>
+                <span class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-300 text-xs font-bold px-2.5 py-1 rounded">Python / Power BI</span>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3 transition-colors">Análisis de Datos e Inteligencia de Negocios</h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 flex-grow transition-colors">
+                Desarrollo de modelos de datos y dashboards interactivos. Limpieza y estructuración de información para facilitar la toma de decisiones estratégicas.
+              </p>
+              <a href="#" class="text-blue-700 dark:text-blue-400 font-bold hover:text-blue-800 dark:hover:text-blue-300 transition-colors inline-flex items-center">
+                Ver repositorio &rarr;
+              </a>
+            </div>
+          </div>
+
+          <div class="bg-white dark:bg-gray-800 rounded-xl shadow-sm hover:shadow-xl transition-all duration-300 border border-gray-100 dark:border-gray-700 overflow-hidden flex flex-col group">
+            <div class="h-48 w-full overflow-hidden bg-gray-100 dark:bg-gray-900">
+              <img 
+                src="proyecto-arquitectura.jpg" 
+                alt="Diagrama de arquitectura de software" 
+                class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+              >
+            </div>
+            <div class="p-6 flex-grow flex flex-col">
+              <div class="flex flex-wrap gap-2 mb-3">
+                <span class="bg-purple-100 dark:bg-purple-900/50 text-purple-800 dark:text-purple-300 text-xs font-bold px-2.5 py-1 rounded">Arquitectura</span>
+                <span class="bg-gray-100 dark:bg-gray-700 text-gray-800 dark:text-gray-300 text-xs font-bold px-2.5 py-1 rounded">Java / Gestión</span>
+              </div>
+              <h3 class="text-xl font-bold text-gray-900 dark:text-white mb-3 transition-colors">Diseño y Planificación de Sistema Web</h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm mb-6 flex-grow transition-colors">
+                Levantamiento de requerimientos y diseño de arquitectura para una aplicación académica. Aplicación de estándares de calidad de software.
+              </p>
+              <a href="#" class="text-blue-700 dark:text-blue-400 font-bold hover:text-blue-800 dark:hover:text-blue-300 transition-colors inline-flex items-center">
+                Ver documentación &rarr;
+              </a>
+            </div>
+          </div>
+
+        </div>
+     </section>
+     
+
+     <section id="contacto" class="py-20 border-t border-gray-200 mt-10">
+        <div class="text-center mb-16">
+          <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 dark:text-white mb-4 transition-colors">Ponte en Contacto</h2>
+          <p class="text-lg text-gray-600 dark:text-gray-300 max-w-2xl mx-auto transition-colors">
+            ¿Buscas un practicante proactivo, con ganas de aprender y una sólida base técnica? ¡Hablemos!
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 bg-white dark:bg-gray-800 p-8 md:p-12 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-700 transition-colors duration-300">
+          
+          <div class="flex flex-col justify-center">
+            <h3 class="text-2xl font-bold text-gray-800 dark:text-white mb-6 transition-colors">Mis coordenadas</h3>
+            
+            <div class="space-y-6">
+              <div class="flex items-center">
+                <div class="bg-blue-100 dark:bg-blue-900/50 p-3 rounded-full text-blue-700 dark:text-blue-400 mr-4 transition-colors">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                </div>
+                <div>
+                  <p class="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider transition-colors">Email</p>
+                  <a href="mailto: matias.rodriguez2336@gmail.com" class="text-lg font-medium text-gray-900 dark:text-gray-200 hover:text-blue-700 dark:hover:text-blue-400 transition-colors">matias.rodriguez2336@gmail.com</a>
+                </div>
+              </div>
+
+              <div class="flex items-center">
+                <div class="bg-blue-100 dark:bg-blue-900/50 p-3 rounded-full text-blue-700 dark:text-blue-400 mr-4 transition-colors">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                </div>
+                <div>
+                  <p class="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider transition-colors">Ubicación</p>
+                  <p class="text-lg font-medium text-gray-900 dark:text-gray-200 transition-colors">Santiago, Chile</p>
+                </div>
+              </div>
+
+              <div class="flex items-center">
+                <div class="bg-blue-100 dark:bg-blue-900/50 p-3 rounded-full text-blue-700 dark:text-blue-400 mr-4 transition-colors">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path></svg>
+                </div>
+                <div>
+                  <p class="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider transition-colors">Redes Profesionales</p>
+                  <div class="flex space-x-4 mt-1">
+                    <a href="https://www.linkedin.com/in/matías-rodríguez-sáez-71598a252" target="_blank" rel="noopener noreferrer" class="text-gray-600 dark:text-gray-400 hover:text-blue-700 dark:hover:text-blue-400 font-medium transition-colors">LinkedIn</a>
+                    <a href="https://github.com/MatiRodri" target="_blank" rel="noopener noreferrer" class="text-gray-600 dark:text-gray-400 hover:text-gray-900 dark:hover:text-white font-medium transition-colors">GitHub</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form action="https://formspree.io/f/xqeygjyd" method="POST" class="flex flex-col space-y-4">
+            
+            <div>
+              <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1 transition-colors" for="nombre">Nombre Completo</label>
+              <input type="text" id="nombre" name="nombre" required class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition-colors" placeholder="Ej. Juan Pérez">
+            </div>
+            
+            <div>
+              <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1 transition-colors" for="email">Correo Electrónico</label>
+              <input type="email" id="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition-colors" placeholder="juan@empresa.com">
+            </div>
+            
+            <div>
+              <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1 transition-colors" for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" required class="w-full px-4 py-3 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:ring-2 focus:ring-blue-600 focus:border-transparent outline-none transition-colors resize-none" placeholder="Hola, vimos tu portafolio y nos gustaría..."></textarea>
+            </div>
+            
+            <button type="submit" class="w-full bg-blue-700 dark:bg-blue-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-blue-800 dark:hover:bg-blue-700 transition-colors shadow-md">
+              Enviar Mensaje
+            </button>
+
+          </form>
+
+        </div>
+     </section>
+
+  </main>
+
+  <footer class="bg-gray-900 text-gray-400 py-8 text-center">
+    <p class="mb-2">&copy; 2026 Matías Rodríguez Sáez. Todos los derechos reservados.</p>
+    <p class="text-sm">Construido con <span class="text-red-500"></span>Angular y Tailwind CSS.</p>
+  </footer>
+     
+     
+</div>

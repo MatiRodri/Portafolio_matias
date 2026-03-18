@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Directiva para nuestro botón de modo oscuro */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "Poppins", sans-serif;
+}
+
+html {
+  font-family: "Poppins", sans-serif;
+  scroll-behavior: smooth; 
+}
